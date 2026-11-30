@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-crypto",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Experiments with the Node.js crypto module: hashing, AES, MACs, KDFs, one-time pads and file encryption.",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
